@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ page.description | default: site.description }}">
+
+    <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+    <meta property="og:description" content="{{ page.description | default: site.description }}">
+    <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+    {% if page.image %}<meta property="og:image" content="{{ site.url }}{{ page.image }}">{% endif %}
+
+    <style>
+        :root {
+            --bg: #111;
+            --text: #e8e8e8;
+            --muted: #9a9a9a;
+            --dim: #666;
+            --rule: #282828;
+            --accent: #fff;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+        /* ---------- header ---------- */
+        header.site {
+            border-bottom: 1px solid var(--rule);
+            margin-bottom: 70px;
+        }
+        header.site .wrap {
+            padding-top: 40px;
+            padding-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .site-title {
+            font-family: 'Impact', Charcoal, sans-serif;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 1.5rem;
+            margin: 0;
+        }
+        .site-title a { color: var(--text); text-decoration: none; }
+        .site-title a:hover { color: var(--accent); }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid var(--rule);
+            padding: 9px 18px;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+        .btn:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: rgba(255,255,255,0.05);
+        }
+
+        /* ---------- post list ---------- */
+        .post-list { list-style: none; margin: 0; padding: 0; }
+        .post-list li {
+            padding-bottom: 38px;
+            margin-bottom: 38px;
+            border-bottom: 1px solid var(--rule);
+        }
+        .post-list li:last-child { border-bottom: none; }
+        .post-list h2 {
+            font-family: 'Impact', Charcoal, sans-serif;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 1.7rem;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+        .post-list h2 a { color: var(--text); text-decoration: none; transition: 0.25s; }
+        .post-list h2 a:hover { color: var(--accent); }
+        .post-meta {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--dim);
+        }
+        .post-excerpt { color: var(--muted); line-height: 1.65; margin: 14px 0 0 0; font-size: 1rem; }
+
+        /* ---------- article body ---------- */
+        article.post h1 {
+            font-family: 'Impact', Charcoal, sans-serif;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: clamp(1.9rem, 6vw, 2.6rem);
+            line-height: 1.1;
+            margin: 0 0 14px 0;
+        }
+        .post-body { margin-top: 48px; }
+        .post-body > *:first-child { margin-top: 0; }
+
+        .post-body p,
+        .post-body li {
+            font-size: 1.06rem;
+            line-height: 1.75;
+            color: #c9c9c9;
+        }
+        .post-body h2 {
+            font-family: 'Impact', Charcoal, sans-serif;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 1.5rem;
+            color: var(--text);
+            margin: 58px 0 18px 0;
+            padding-top: 10px;
+            border-top: 1px solid var(--rule);
+        }
+        .post-body h3 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text);
+            margin: 38px 0 14px 0;
+        }
+        .post-body a { color: var(--text); text-decoration: underline; text-decoration-color: #555; text-underline-offset: 3px; }
+        .post-body a:hover { text-decoration-color: var(--accent); }
+        .post-body strong { color: var(--text); }
+
+        .post-body img,
+        .post-body video {
+            width: 100%;
+            height: auto;
+            display: block;
+            background: #000;
+            border-radius: 3px;
+            margin: 36px 0 10px 0;
+        }
+        .post-body figure { margin: 36px 0; }
+        .post-body figure img { margin: 0; }
+        .post-body figcaption,
+        .post-body img + em {
+            display: block;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--dim);
+            margin-top: 12px;
+            font-style: normal;
+        }
+
+        .post-body blockquote {
+            margin: 32px 0;
+            padding: 4px 0 4px 22px;
+            border-left: 2px solid var(--rule);
+            color: var(--muted);
+        }
+        .post-body blockquote p { margin: 8px 0; }
+
+        .post-body code {
+            font-family: 'Consolas', 'SF Mono', Menlo, monospace;
+            font-size: 0.88em;
+            background: #1d1d1d;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #e0e0e0;
+        }
+        .post-body pre {
+            background: #000;
+            border: 1px solid var(--rule);
+            border-radius: 3px;
+            padding: 18px;
+            overflow-x: auto;
+            margin: 28px 0;
+        }
+        .post-body pre code { background: none; padding: 0; font-size: 0.85rem; line-height: 1.6; }
+
+        .post-body table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 0.95rem; }
+        .post-body th, .post-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+        .post-body th { text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.7rem; color: var(--muted); font-weight: normal; }
+
+        .post-body hr { border: none; border-top: 1px solid var(--rule); margin: 48px 0; }
+
+        /* ---------- footer ---------- */
+        footer.site {
+            border-top: 1px solid var(--rule);
+            margin-top: 90px;
+        }
+        footer.site .wrap {
+            padding-top: 34px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+        footer.site .name {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--muted);
+        }
+        footer.site .links { margin-top: 14px; }
+        footer.site .links a {
+            color: var(--dim);
+            text-decoration: none;
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+            margin: 0 6px;
+        }
+        footer.site .links a:hover { color: var(--accent); }
+
+        .post-nav { margin-top: 70px; }
+    </style>
+</head>
+<body>
+
+    <header class="site">
+        <div class="wrap">
+            <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+            <a class="btn" href="{{ site.main_site }}">Portfolio &rarr;</a>
+        </div>
+    </header>
+
+    <main class="wrap">
+        {{ content }}
+    </main>
+
+    <footer class="site">
+        <div class="wrap">
+            <div class="name">Maxwell Ansel</div>
+            <div class="links">
+                <a href="{{ site.main_site }}">Portfolio</a> &middot;
+                <a href="https://github.com/MaxwellMrks" target="_blank" rel="noopener">GitHub</a> &middot;
+                <a href="https://www.youtube.com/@MaxwellsProjects" target="_blank" rel="noopener">YouTube</a> &middot;
+                <a href="https://www.instagram.com/maxwellmrks/?hl=en" target="_blank" rel="noopener">Instagram</a> &middot;
+                <a href="https://www.linkedin.com/in/maxwell-ansel-a4b27839a" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
