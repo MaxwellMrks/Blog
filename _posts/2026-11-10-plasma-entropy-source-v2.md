@@ -146,9 +146,6 @@ frequency spectrum set up in Python, and the peak with the most amplitude was ar
 3 kHz. And now I'm still seeing that, but with better methodology (e.g. filtering) and
 instrumentation — and I can see the waveform.
 
-![Noise at the anode before filtering](/Powersupplynoise.jpg)
-*The 3.02 kHz sawtooth at the anode*
-
 I needed to test my power supply (HV boost) directly, which is where it went comically
 wrong. I had to supply a load to the boost supply to test what switching noise it
 produced. I couldn't use a resistor unless it was very high wattage, because it would
