@@ -259,6 +259,16 @@ spotted a lot of noise at 60 MHz and below. Tube off versus on, below.
 ![Spectrum with the tube on](/TubeOnFFT1.jpeg)
 *100 MHz — tube on*
 
+### Day 10 - 11/11
+Dr. Takai is helping me figure out what the plasma frequency of the tube would be. 
+In order for him to do this, he must know the volumn of electrons moving throughout the tube. 
+The variables needed are pressure, current, and diameter of the tube. The only unknown is pressure. 
+I want be as accurate as possible, what I'm going to do is essentially use paschen's law , to figure 
+out the breakdown voltage of the tube itself which is dependent on pressure. I'm going to measure the 
+spark gap of the RF module, starting as small as possible. Then picking an arbitrary pressure typical of 
+neon gas discharge tubes, and inserting into Paschen's law. I'll see whether Vb of paschen's law, 
+equals the strike voltage which the tube breaks down under. 
+
 ## Links
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
