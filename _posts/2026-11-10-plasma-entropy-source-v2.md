@@ -14,6 +14,7 @@ broadband in nature and produced by a combination of shot noise, thermal, and ga
 ionization factors. The intention is to try and identify the plasma striation
 frequency as well as predict and identify the plasma frequency. How will it appear? In what frequency? 
 
+
 ## Schematic
 
 ![Schematic of the full instrument](/FullInstrumentSchematic.jpg)
