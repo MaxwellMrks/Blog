@@ -175,9 +175,6 @@ an afterthought.
 I forgot to mention: throughout testing and building the power supply for this tube, I
 taught myself KiCad, and have been preparing to order my first PCB.
 
-![The 3.02 kHz sawtooth at the anode](/StriationPic.jpg)
-*3D render of the logic board*
-
 ![The finished PCB](/PCBpic2.jpg)
 *Board layout in KiCad*
 
