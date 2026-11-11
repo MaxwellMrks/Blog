@@ -48,7 +48,7 @@ In order to filter mains ripple out, I put one 7500 µF or 8500 µF capacitor pe
 of half-wave rectifier. As predicted, the ripple is 60 Hz post-rectification. For
 whatever reason I noticed some higher frequency noise as well on my oscilloscope, the
 Vpp in the mV, so noise of relatively low amplitude. I added linear regulators (L7812)
-and 0.1 µF and 100 µF on the output. Now the noise is no more.
+and 0.1 µF and 100 µF on the output. Now the noise is in the mV in amplitude.
 
 ![Filter capacitors on the linear supply](/FATCAPs.jpeg)
 *The linear supply, built around a transformer salvaged from an old radio receiver*
@@ -121,7 +121,10 @@ noise, although I need to mitigate the noise further.
 I designed several filters to try and filter out the 3 kHz noise. Although I
 successfully filtered out the high ends, something was amiss — the math wasn't
 'mathing'. My first LC filter (Day 4) wasn't filtering out the 2–6 kHz noise despite the
-cutoff being set at 610 Hz.
+cutoff being set at 193 Hz.
+
+F =  1/(2π√(0.01 × 68e-6))  =  193 Hz
+
 
 I decided to design several more filters and test each one. I designed four total,
 including the original. The last one worked the best: a 68 µF cap going to ground, a
