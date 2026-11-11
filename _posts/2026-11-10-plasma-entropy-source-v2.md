@@ -12,7 +12,7 @@ manufactured for radar calibration. This is the second and final iteration of th
 project. My goal is to measure and identify the electrical noise spectrum, which is
 broadband in nature and produced by a combination of shot noise, thermal, and gas
 ionization factors. The intention is to try and identify the plasma striation
-frequency. How will it appear? In what frequency? Can we change the frequency?
+frequency as well as predict and identify the plasma frequency. How will it appear? In what frequency? 
 
 ## Schematic
 
