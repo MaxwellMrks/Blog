@@ -255,6 +255,7 @@ spotted a lot of noise at 60 MHz and below. Tube off versus on, below.
 
 
 ![100mhz tube off](/100mhz2.jpeg)
+
 ![100mhz tube on](/100mhz.jpeg)
 
 We noticed a change and we're able to isolate that change to be around 60mhz, see below. 
