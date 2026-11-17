@@ -280,7 +280,10 @@ I also have a feeling the amplitude is very small, and to get a reading of it I'
 
 
 ### Day 11 - 11/13
-I've been playing around today with coupling capacitors, and what the audio would sound like because of the significant amount of noise in the audio range. I started off by wiring a 68uF and 10nF cap in parallel, with a 100k resistor to ground, forming an RC filter with a very low cut off. To my amusement I accidently created a pulse tube - the caps filling up and dumping 300v into the tube, dumping 3.3 joules of energy according to my math. It pulses, and it quite entertaining to watch. Dr
+I've been playing around today with coupling capacitors, and what the audio would sound like because of the significant amount of noise in the audio range. I started off by wiring a 68uF and 10nF cap in parallel, with a 100k resistor to ground, forming an RC filter with a very low cut off. To my amusement I accidently created a pulse tube - the caps filling up and dumping 300v into the tube, dumping 3.3 joules of energy according to my math. It pulses, and it's quite entertaining to watch. 
+
+## Day 12 - 11/16 
+I've started fabricating the sheet metal enclosure. Although the whole start up sequence; (filament, strike, sustain) would've been nice fully automated just as the V.1 was, I realized that for this application (V.2), which is solely instrumental, I prefer to have more autonomy over the workings/start-up of the tube. For example, I can choose to run it on just RF or run it without the filament on. There are more variables I have control over when there is a switch to control each one, as opposed to the alternative, which is a single switch, that starts the automated logic which starts the tube. Therefore, I've opted to not use the PCB, the logic board which starts the tube, and that I spent so much time on. If this instrument's purpose was demonstrational, I would've opted for the PCB, but the purpose of this is to study the plasma noise spectrum, and discharge characteristics. 
 
 
 ## Links
