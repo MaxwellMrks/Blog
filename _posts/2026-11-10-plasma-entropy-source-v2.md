@@ -253,6 +253,14 @@ worked. We were able to see that the GSH-1 is inherently noisy in nature, even v
 inductive coupling. We first looked at the high ends and didn't see much until we
 spotted a lot of noise at 60 MHz and below. Tube off versus on, below.
 
+
+![100mhz tube off](/100mhz(1).jpeg)
+![100mhz tube on](/100mhz.jpeg)
+
+We noticed a change and we're able to isolate that change to be around 60mhz, see below. 
+
+![60mhz tube on](/60mhz.jpeg)
+
 ![Spectrum with the tube off](/TubeOffFFT.jpeg)
 *60 MHz — tube off*
 
