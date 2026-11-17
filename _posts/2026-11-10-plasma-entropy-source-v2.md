@@ -262,22 +262,28 @@ We noticed a change and we're able to isolate that change to be around 60mhz, se
 
 ![60mhz tube on](/60mhz.jpeg)
 
+But it was really the low ends which lit up when the tube was ignited. 
+
 ![Spectrum with the tube off](/TubeOffFFT.jpeg)
-*60 MHz — tube off*
+*tube off*
 
 ![Spectrum with the tube on](/TubeOnFFT1.jpeg)
-*100 MHz — tube on*
+*tube on*
 
 ### Day 10 - 11/11
 Dr. Takai is helping me figure out what the plasma frequency of the tube would be. 
 In order for him to do this, he must know the volumn of electrons moving throughout the tube. 
 The variables needed are pressure, current, and diameter of the tube. The only unknown is pressure. 
 
+He hypothesizes the frequency to be somewhere in the 3.5ghz range, which means due to the sampling limit of the oscilloscope we were using (2.1ghz) we wouldn't of seen it.
+I also have a feeling the amplitude is very small, and to get a reading of it I'm going to have to amplify the signal if there, and process it accordingly. 
+
+
+### Day 11 - 11/13
+I've been playing around today with coupling capacitors, and what the audio would sound like because of the significant amount of noise in the audio range. I started off by wiring a 68uF and 10nF cap in parallel, with a 100k resistor to ground, forming an RC filter with a very low cut off. To my amusement I accidently created a pulse tube - the caps filling up and dumping 300v into the tube, dumping 3.3 joules of energy according to my math. It pulses, and it quite entertaining to watch. Dr
+
+
 ## Links
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
 - [Video of the tube running](https://youtu.be/s_igyPxpAmQ)
-
-### Day 11 - 11/13
-I've been playing around today with coupling capacitors, and what the audio would sound like because of the significant amount of noise in the audio range. I started off by wiring a 68uF and 10nF cap in parallel, with a 100k resistor to ground, forming an RC filter with a very low cut off. To my amusement I accidently created a pulse tube - the caps filling up and dumping 300v into the tube, dumping 3.3 joules of energy according to my math. 
-  
