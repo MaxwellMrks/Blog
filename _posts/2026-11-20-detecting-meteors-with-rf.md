@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Detecting Meteors with RF: Making Music"
+title: "Detecting Meteors with RF: Meteor Music?"
 description: "Listening for meteor trails by forward scatter, and turning the pings into sound."
 ---
 
@@ -26,22 +26,11 @@ description: "Listening for meteor trails by forward scatter, and turning the pi
 
 ## Abstract
 
-What the project is and what you're trying to find out. One paragraph.
+We can detect meteors burning up in the upper atmosphere by tuning into a pilot station with a very specific MHz frequency that's unreachable during normal conditions. When a meteor passes between the receiver and distant signal being transmitted, the signal reflects off of the ionization trail being produced by the meteor and enables us to receive the distant pilot signal momentarily. The length of the signal made audible, is dependent on the size of the meteor - and the duration of time it takes to decay. The sounds produced by the ionization of meteors are unique because of this factor, the sound is only repeatable if the size of the meteor remains the same, which the probability of is low.
 
-## How Forward Scatter Works
 
-The principle: a meteor entering the atmosphere leaves a column of ionized air
-behind it, which briefly reflects radio waves. Point a receiver at a distant
-transmitter you can't normally hear, and every so often a trail bounces its
-carrier over the horizon to you — a ping lasting anywhere from a fraction of a
-second to several seconds.
-
-Worth saying here which transmitter you're using and why, since that's the
-decision everything else follows from.
-
-## The Receiver
-
-Hardware: antenna, SDR or receiver, filtering, what you built versus bought.
+# Hardware 
+I'm using an ICOM-PCR1000, an analogue low noise receiver. 
 
 ## Turning Pings Into Sound
 
@@ -50,11 +39,13 @@ musical — what you're mapping to pitch, duration, timbre, and why.
 
 ## What It Sounds Like
 
-<!-- embed audio or video here -->
+Soon
 
 ## Build Log
 
 ### Day 1 — 00/00
+Set up the hardware and downloaded the software. Having a blast searching for different stations - I ran a wire 40feet to the roof of my apartment building from my bedroom window, as a makeshift janky antenna. I can listen as far as Philly confirmed - maybe 70khz Cincinnati at night but haven't confirmed for sure due to interference. New York stations such as 71Khz is bleeding in I believe. 
+
 
 ## Links
 
