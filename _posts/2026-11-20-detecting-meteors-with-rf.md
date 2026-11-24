@@ -30,12 +30,11 @@ We can detect meteors burning up in the upper atmosphere by tuning into a pilot 
 
 
 # Hardware 
-I'm using an ICOM-PCR1000, an analogue low noise receiver. 
+I'm using an ICOM-PCR1000, an analogue low noise receiver, and a Yagi antenna. 
 
 ## Turning Pings Into Sound
 
-The part the title promises. How you get from an RF signal to something
-musical — what you're mapping to pitch, duration, timbre, and why.
+Soon
 
 ## What It Sounds Like
 
@@ -43,8 +42,13 @@ Soon
 
 ## Build Log
 
-### Day 1 — 00/00
-Set up the hardware and downloaded the software. Having a blast searching for different stations - I ran a wire 40feet to the roof of my apartment building from my bedroom window, as a makeshift janky antenna. I can listen as far as Philly confirmed - maybe 70khz Cincinnati at night but haven't confirmed for sure due to interference. New York stations such as 71Khz is bleeding in I believe. 
+## Day 1 — 11/20
+Set up the hardware and downloaded the software. Having a blast searching for different stations - I ran a wire 40 feet to the roof of my apartment building from my bedroom window, as a makeshift janky antenna. I can listen as far as Philly confirmed - maybe 70khz Cincinnati at night but haven't confirmed for sure due to interference. New York stations such as 710Khz iseeding in I believe. 
+
+## Day 2 - 11/23
+I finally got a real antenna, a Yagi, which I set up on the roof of my building. I pointed it southwest and fed coaxial cable from the antenna to my room. 
+I found stations, 40-80 MHz to tune into. I identified several pilot waves, and what I believe to be airplanes judging by the frequency changing in time, due to doppler shift. As the object of reflection moves farther away, the signal decreases in frequency. See below, from the station 54.308400 MHz.
+
 
 
 ## Links
