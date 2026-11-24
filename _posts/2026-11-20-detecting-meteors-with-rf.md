@@ -52,6 +52,12 @@ I found stations, 40-80 MHz to tune into. I identified several pilot waves, and 
 ![Planesover15minutes](7630840015mins.jpeg)
 *Planes*
 
+![MorePlanes](82.308400(philly).jpg) 
+*More Planes*
+
+I just keep seeing planes. Until I found a very interesting signal on 76.3084 MHz. 
+
+
 
 ## Links
 
