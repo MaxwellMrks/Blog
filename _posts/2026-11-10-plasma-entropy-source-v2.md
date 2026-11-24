@@ -285,7 +285,9 @@ I've been playing around today with coupling capacitors, and what the audio woul
 ## Day 12 - 11/16 
 I've started fabricating the sheet metal enclosure. Although the whole start up sequence; (filament, strike, sustain) would've been nice fully automated just as the V.1 was, I realized that for this application (V.2), which is solely instrumental, I prefer to have more autonomy over the workings/start-up of the tube. For example, I can choose to run it on just RF or run it without the filament on. There are more variables I have control over when there is a switch to control each one, as opposed to the alternative, which is a single switch, that starts the automated logic which starts the tube. Therefore, I've opted to not use the PCB, the logic board which starts the tube, and that I spent so much time on. If this instrument's purpose was demonstrational, I would've opted for the PCB, but the purpose of this is to study the plasma noise spectrum, and discharge characteristics. 
 
-
+# Day 13 - 11/22 
+The fabrication is going well, I'm almost done with the enclosure of the cathode side , essentially the instrument will be modular , two seperate anode and cathode enclosures connected through metal tubing. 
+![FabProgressCathode](/TubeOnFFT1.jpeg)
 ## Links
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
