@@ -49,7 +49,7 @@ Set up the hardware and downloaded the software. Having a blast searching for di
 I finally got a real antenna, a Yagi, which I set up on the roof of my building. I pointed it southwest and fed coaxial cable from the antenna to my room. 
 I found stations, 40-80 MHz to tune into. I identified several pilot waves, and what I believe to be airplanes judging by the frequency changing in time, due to doppler shift. As the object of reflection moves farther away, the signal decreases in frequency. See below, from the station 54.308400 MHz.
 
-![Planesover15minutes](7630840015mins.jpeg)
+![Planesover15minutes](7630840015mins.jpeg) 
 *Planes*
 
 ![MorePlanes](82.308400(philly).jpg) 
