@@ -49,15 +49,18 @@ Set up the hardware and downloaded the software. Having a blast searching for di
 I finally got a real antenna, a Yagi, which I set up on the roof of my building. I pointed it southwest and fed coaxial cable from the antenna to my room. 
 I found stations, 40-80 MHz to tune into. I identified several pilot waves, and what I believe to be airplanes judging by the frequency changing in time, due to doppler shift. As the object of reflection moves farther away, the signal decreases in frequency. See below, from the station 54.308400 MHz.
 
-![Planesover15minutes](7630840015mins.jpeg) 
-*Planes*
+![Fifteen minutes of Doppler-shifted aircraft reflections](/7630840015mins.jpeg)
+*Planes over fifteen minutes*
 
-![MorePlanes](82.308400(philly).jpg) 
-*More Planes*
+![Aircraft reflections picked up toward Philadelphia](/82.308400%28philly%29.jpg)
+*More planes*
+
 
 I just keep seeing planes. Until I found a very interesting signal on 76.3084 MHz. 
 
-![MorePlanes]( weird_modulationspectrogram.jpeg) 
+![Unidentified modulation on 76.3084 MHz](/weird_modulationspectrogram.jpeg)
+*Unidentified modulation on 76.3084 MHz*
+
 
 ## Links
 
