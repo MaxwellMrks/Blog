@@ -61,6 +61,16 @@ I just keep seeing planes. Until I found a very interesting signal on 76.3084 MH
 ![Unidentified modulation on 76.3084 MHz](/weird_modulationspectrogram.jpeg)
 *Unidentified modulation on 76.3084 MHz*
 
+# Day 3 - 11/28 
+I found what I believe to be my first meteor; it seems to be one that has broken into two smaller meteors, one with lower shifted frequencies then the other, meaning it probably was moving at a faster velocity away from me then the other, due to doppler shift. 
+
+![Potential Meteor MHz](/meteor1.jpeg)
+
+I filtered away the background noise and was left with a nice wav file, enabling us to "hear" the meteor well. 
+
+I've been using spectrum labs, and audacity to record and manually comb through 12 hours of data at a time. It's too much, and too time consuming. With the help of Claude code, I created a better way to analyze data. A python script to enable the bookmarking of astronomical "events" that is; airplanes, moon reflections, satellites, the ISS, the meteors we are trying to find. Spectrum Labs is a rather amazing software in my opinion. The problem is it specializes in live analysis and FFTs, I needed to analyze recordings instead. The software is open source and on my GitHub 
+
+![event](/meteor1.jpeg)
 
 ## Links
 
