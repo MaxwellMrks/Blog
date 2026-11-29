@@ -72,6 +72,8 @@ I've been using spectrum labs, and audacity to record and manually comb through 
 
 ![event](/meteor1.jpeg)
 
+I fed the 12-hour wav file to Claude, and told Claude to increase the decibel count , I found faint carriers I hadn't noticed before, which look like are being reflected by meteor scatter.  
+
 ## Links
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks)
