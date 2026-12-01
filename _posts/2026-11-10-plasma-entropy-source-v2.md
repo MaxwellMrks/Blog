@@ -288,7 +288,14 @@ I've started fabricating the sheet metal enclosure. Although the whole start up 
 # Day 13 - 11/22 
 The fabrication is going well, I'm almost done with the enclosure of the cathode side , essentially the instrument will be modular , two seperate anode and cathode enclosures connected through metal tubing. 
 ![FabProgressCathode](/TubeOnFFT1.jpeg)
-## Links
+
+
+# Day 14 - 11/30 
+"Day 14" isn't entirely accurate at this point, although the circuitry, power-supply design, and pcb design didn't take very long - the fabrication of the enclosure has taken a while.... but I will say that it looks objectively fabulous. There are two coaxial outputs on the anode side, one is for audio, the other for a scope or whatever one might want to attach - they are identical. On the anode there are two 10nF caps, and two 10M resistors shunted to ground. These are so the caps don't stay charged, dumping 300V into the prob of an oscilloscope. The high pass filter formed by the resistors and capacitors equate to all frequencies above 1.59Hz being passed. 1.59Hz is negligible.
+
+![The positive column fully extended](/GSH2.JPG)
+![The positive column fully extended](/GSH2.JPG)
+## Links. 
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
 - [Video of the tube running](https://youtu.be/s_igyPxpAmQ)
