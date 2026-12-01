@@ -295,8 +295,8 @@ The fabrication is going well, I'm almost done with the enclosure of the cathode
 
 Thanks for Professor Adam Apostolos for helping me with the welds, they look amazing. 
 
-![Unfinished_enclosure](/UnfinishedFab1.jpeg)
 ![Unfinished_enclosure](/UnfinishedFab2.jpeg)
+
 ## Links. 
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
