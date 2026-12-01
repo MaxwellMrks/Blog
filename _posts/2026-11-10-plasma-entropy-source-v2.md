@@ -2,7 +2,7 @@
 layout: post
 title: "Plasma Entropy Source"
 subtitle: "V.2 — Build Log"
-description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for plasma striation frequency."
+description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency."
 ---
 
 ## Abstract
@@ -14,6 +14,7 @@ broadband in nature and produced by a combination of shot noise, thermal, and ga
 ionization factors. The intention is to try and identify the plasma striation
 frequency as well as predict and identify the plasma frequency. How will it appear? In what frequency? 
 
+Special thanks to Dr. Helio Takai and Prof. Adam Apostolos for supporting this project. 
 
 ## Schematic
 
@@ -296,6 +297,8 @@ The fabrication is going well, I'm almost done with the enclosure of the cathode
 Thanks for Professor Adam Apostolos for helping me with the welds, they look amazing. 
 
 ![Unfinished_enclosure](/UnfinishedFab2.jpeg)
+
+I think I'll be able to find the frequency and measure it, even if it's low amplitude. The thing is, there's basically a Langmuir probe built into the GSH-1, it's the anode, so even if the amplitude of the noise is too low to measure via induction, I can measure it directly via probe built into the tube. That would consist of just reading the noise coupled via capacitor. 
 
 ## Links. 
 
