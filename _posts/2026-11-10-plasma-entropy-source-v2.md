@@ -234,8 +234,7 @@ Really fun day today. Dr. Helio Takai and I took a look at the noise spectrum in
 tube, and the near and far fields as well. We used a bipodal antenna and witnessed
 predominantly 0–50 kHz noise. More data certainly needs to be taken, but so far the tube
 is noisy in nature — not quite as broadband as the Soviets advertised. That's alright,
-though, because they didn't have frequency analyzers in the 1970s, so we forgive their
-falsehoods.
+however - they didn't have frequency analyzers in the 1970s, and non the less they were fabulous engineers. 
 
 ![The antenna setup](/Antenna.jpeg)
 *The antenna setup*
@@ -276,7 +275,7 @@ Dr. Takai is helping me figure out what the plasma frequency of the tube would b
 In order for him to do this, he must know the volumn of electrons moving throughout the tube. 
 The variables needed are pressure, current, and diameter of the tube. The only unknown is pressure. 
 
-He hypothesizes the frequency to be somewhere in the 3.5ghz range, which means due to the sampling limit of the oscilloscope we were using (2.1ghz) we wouldn't of seen it.
+He hypothesizes the frequency to be somewhere in the 3.5GHz range, which means due to the sampling limit of the oscilloscope we were using (2.1ghz) we wouldn't of seen it.
 I also have a feeling the amplitude is very small, and to get a reading of it I'm going to have to amplify the signal if there, and process it accordingly. 
 
 
@@ -299,6 +298,18 @@ Thanks for Professor Adam Apostolos for helping me with the welds, they look ama
 ![Unfinished_enclosure](/UnfinishedFab2.jpeg)
 
 I think I'll be able to find the frequency and measure it, even if it's low amplitude. The thing is, there's basically a Langmuir probe built into the GSH-1, it's the anode, so even if the amplitude of the noise is too low to measure via induction, I can measure it directly via probe built into the tube. That would consist of just reading the noise coupled via capacitor. 
+
+# Day 15 - 12/6 
+Day 15, has more so been a week of work, finishing up the fabrication, I am finally done. It looks wonderful, if not a tad brutalist. 
+![FabProgressCathode](/TubeOnFFT1.jpeg)
+![FabProgressCathode](/TubeOnFFT1.jpeg)
+![FabProgressCathode](/TubeOnFFT1.jpeg)
+![FabProgressCathode](/TubeOnFFT1.jpeg)
+![FabProgressCathode](/TubeOnFFT1.jpeg)
+
+The next step is to plug in a frequency analyzer, into one of the coaxial outputs and finally see the noise spectrum, now shielded from EMI by the steel enclosure. I still have to make a screen which will go over the top of the metal tube. 
+
+
 
 ## Links. 
 
