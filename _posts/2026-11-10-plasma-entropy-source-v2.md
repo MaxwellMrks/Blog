@@ -301,12 +301,14 @@ I think I'll be able to find the frequency and measure it, even if it's low ampl
 
 # Day 15 - 12/6 
 Day 15, has more so been a week of work, finishing up the fabrication, I am finally done. It looks wonderful, if not a tad brutalist. 
-![FabProgressCathode](/TubeOnFFT1.jpeg)
-![FabProgressCathode](/TubeOnFFT1.jpeg)
-![FabProgressCathode](/TubeOnFFT1.jpeg)
-![FabProgressCathode](/TubeOnFFT1.jpeg)
-![FabProgressCathode](/TubeOnFFT1.jpeg)
-
+![FabProgress](/Fab1.jpeg)
+![FabProgress](/Fab2.jpeg)
+![FabProgress](/Fab3.jpeg)
+![FabProgress](/Fab4.jpeg)
+![FabProgressCathode](/Fab5.jpeg)
+![FabProgressCathode](/Fab6.jpeg)
+![FabProgressCathode](/Fab7.jpeg)
+![FabProgressCathode](/Fab8.jpeg)
 The next step is to plug in a frequency analyzer, into one of the coaxial outputs and finally see the noise spectrum, now shielded from EMI by the steel enclosure. I still have to make a screen which will go over the top of the metal tube. 
 
 
