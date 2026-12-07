@@ -5,6 +5,7 @@ subtitle: "V.2 — Build Log"
 description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency."
 ---
 ![Waveform](/Finished1.jpeg)
+*Finished Instrument*
 ## Abstract
 
 The GSH-1 is a 1970s-era hot cathode, neon-fill gas-discharge tube the Soviets
