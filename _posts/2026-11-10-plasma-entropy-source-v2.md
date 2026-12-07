@@ -324,6 +324,12 @@ Now for the fun part, the noise characterization and actually starting the main 
 ![Waveform](/Finished6.jpeg)
 ![Waveform](/Finished7.jpeg)
 
+So, relaxation-oscillation or plasma striations? It's time to prove either or, so I can move on to hunting the plasma frequencies. I will have a definitive test, using two photodiodes, set up on either end of the tube, plugged into channel 1, and 2 of a scope, I will then compare the wave forms to see, if they are in the same phase, it's most likely relaxation oscillation, if offset for sure plasma striations because that would indicate the ionization is occurring in waves from cathode to anode. 
+
+I theorize that they are plasma striations for a few reasons. If it was a relaxation oscillation, that would require a resistor and capacitor. I have both; the ballast resistor is 1k. The coupling capacitors are 10nF, but I know these aren't involved in the theoretical interaction because the 3KHz saw tooth was seen before the coupling capacitors were added. If C, out of RC is the capacitance of wires, tube, or something throughout the system that's not an actual capacitor, the capacitance would be negligible, causing Tau in RC to be 330us, for 3KHz the stray capacitance would have to amount to .3uF, which is essentially impossible because stray capacitance typically amounts to somewhere in the picofarad. 
+
+Additionally, the frequency is somewhat characteristic of plasma striations, they appear usually somewhere 1-10KHz. 
+
 
 
 ## Links. 
