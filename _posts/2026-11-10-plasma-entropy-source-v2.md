@@ -330,6 +330,13 @@ I theorize that they are plasma striations for a few reasons. If it was a relaxa
 
 Additionally, the frequency is somewhat characteristic of plasma striations, they appear usually somewhere 1-10KHz. 
 
+As seen previously, the DC power supply's switching noise is somewhere around 200KHz, which was tested with a dummy load, and even with the GSH-1 as the load, no noise was present because of the LC pi filter. 
+
+The 3KHz saw tooth only appears farther down the signal chain, being the tube. Plasma striations are seemingly the answer. 
+
+If they are proved to be plasma striations, the interesting question is about the discharge itself. Why do the peaks alternate in amplitude? Why is it a double sawtooth (it peaks , then dips, then peaks again). 
+There are many questions to be answered. 
+
 
 
 ## Links. 
