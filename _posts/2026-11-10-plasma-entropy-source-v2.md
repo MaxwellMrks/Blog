@@ -316,6 +316,7 @@ The next step is to plug in a frequency analyzer, into one of the coaxial output
 Now for the fun part, the noise characterization and actually starting the main purpose of this project and attempting to answer the research question at hand. I plugged in my 221A Tektronix Oscilloscope into the 10nF coaxial out. See below, the waveform starts sporadically, shifting from 1-6KHz, then stabilizing at 3KHz.
 
 ![Waveform](/Finished1.jpeg)
+*Before wave-form stabilization*
 ![Waveform](/Finished2.jpeg)
 ![Waveform](/Finished3.jpeg)
 ![Waveform](/Finished4.jpeg)
