@@ -4,7 +4,7 @@ title: "Plasma Entropy Source"
 subtitle: "V.2 — Build Log"
 description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency."
 ---
-
+![Waveform](/Finished1.jpeg)
 ## Abstract
 
 The GSH-1 is a 1970s-era hot cathode, neon-fill gas-discharge tube the Soviets
@@ -310,6 +310,17 @@ Day 15, has more so been a week of work, finishing up the fabrication, I am fina
 ![FabProgressCathode](/Fab7.jpeg)
 ![FabProgressCathode](/Fab8.jpeg)
 The next step is to plug in a frequency analyzer, into one of the coaxial outputs and finally see the noise spectrum, now shielded from EMI by the steel enclosure. I still have to make a screen which will go over the top of the metal tube. 
+
+# Day 16 - 12/7 
+Now for the fun part, the noise characterization and actually starting the main purpose of this project and attempting to answer the research question at hand. I plugged in my 221A Tektronix Oscilloscope into the 10nF coaxial out. See below, the waveform starts sporadically, shifting from 1-6KHz, then stabilizing at 3KHz.
+
+![Waveform](/Finished1.jpeg)
+![Waveform](/Finished2.jpeg)
+![Waveform](/Finished3.jpeg)
+![Waveform](/Finished4.jpeg)
+![Waveform](/Finished5.jpeg)
+![Waveform](/Finished6.jpeg)
+![Waveform](/Finished7.jpeg)
 
 
 
