@@ -341,6 +341,7 @@ There are many questions to be answered.
 I've been planning on how to sample the plasma frequencies, which Dr. Helio Takai speculates will be around 3.5GHz. In order to sample this, I'm going to have to mix the signal with one produced by a signal generator. I purchased a signal generator and am planning the signal chain currently. I want to generate a signal close to 3.5GHz, if this is indeed the plasma frequency. If it is, I will take the difference between them and filter out the sum. If the difference is small enough it can be in the audible range which would be really interesting, and essentially allowing me to listen to electrons oscillating in and out of the valence shell of neon atoms. Which is an insane prospect. 
 
 
+
 ## Links. 
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
