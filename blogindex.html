@@ -1,0 +1,34 @@
+---
+layout: default
+---
+
+{%- comment -%}
+  Ordering:
+    - A post with  pinned: true  in its front matter goes to the top.
+    - Several pinned posts are ordered by  order: 1, order: 2, ...
+      (a pinned post with no order sorts after those that have one).
+    - Everything else follows, newest first by the date in its filename.
+{%- endcomment -%}
+
+{% assign pinned = site.posts | where: "pinned", true | sort: "order" %}
+{% assign rest   = site.posts | where_exp: "p", "p.pinned != true" %}
+{% assign ordered = pinned | concat: rest %}
+
+<ul class="post-list">
+    {% for post in ordered %}
+    <li>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <div class="post-meta">
+            {{ post.date | date: "%B %-d, %Y" }}
+            {%- if post.status %} &nbsp;&middot;&nbsp; {{ post.status }}{% endif -%}
+        </div>
+        <p class="post-excerpt">
+            {{ post.description | default: post.excerpt | strip_html | truncate: 220 }}
+        </p>
+    </li>
+    {% endfor %}
+</ul>
+
+{% if site.posts.size == 0 %}
+<p class="post-excerpt">No posts yet.</p>
+{% endif %}
