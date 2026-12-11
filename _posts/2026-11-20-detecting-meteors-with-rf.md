@@ -1,28 +1,8 @@
 ---
 layout: post
-title: "Detecting Meteors with RF: Meteor Music?"
-description: "Listening for meteor trails by forward scatter, and turning the pings into sound."
+title: "Detecting Meteor Scatter"
+description: "Listening for meteor trails by forward scatter and turning the pings into sound. This project is multifaceted, there is a musical component, as well as scientific.  
 ---
-
-<!--
-  ─────────────────────────────────────────────────────────────────────
-  SCAFFOLD — replace the sections below with your own writing and delete
-  this comment. The headings are a suggestion; cut or reorder freely.
-
-  Filename matters: it must stay YYYY-MM-DD-title.md in _posts/, because
-  Jekyll reads the date from the filename to order the blog.
-
-  Images: put the file in /assets/ and reference it as
-      ![Antenna](/assets/antenna.jpg)
-      *Antenna*
-  The italic line directly after an image becomes a caption.
-
-  Audio: a sound file works the same way as video —
-      <audio controls src="/assets/meteorping.mp3"></audio>
-  Keep audio files out of git if they're large; host long recordings
-  on YouTube or SoundCloud and embed instead.
-  ─────────────────────────────────────────────────────────────────────
--->
 
 ## Abstract
 
@@ -31,14 +11,6 @@ We can detect meteors burning up in the upper atmosphere by tuning into a pilot 
 
 # Hardware 
 I'm using an ICOM-PCR1000, an analogue low noise receiver, and a Yagi antenna. 
-
-## Turning Pings Into Sound
-
-Soon
-
-## What It Sounds Like
-
-Soon
 
 ## Build Log
 
@@ -71,6 +43,17 @@ I filtered away the background noise and was left with a nice wav file, enabling
 I've been using spectrum labs, and audacity to record and manually comb through 12 hours of data at a time. It's too much, and too time consuming. With the help of Claude code, I created a better way to analyze data. A python script to enable the bookmarking of astronomical "events" that is; airplanes, moon reflections, satellites, the ISS, the meteors we are trying to find. Spectrum Labs is a rather amazing software in my opinion. The problem is it specializes in live analysis and FFTs, I needed to analyze recordings instead. The software is open source and on my GitHub 
 
 ![event](/meteor1.jpeg)
+
+# Day 4 12/8 
+I now have two ICOM radio receivers; one leads to a Yagi pointed 265 degrees northwest. I haven't set up the other yet, however I will point it in the opposite direction, enabling me to compare the two spectrograms, and theoretically figure out the trajectory and origin of the meteors. 
+
+Dr. Helio Takai has told me that higher ozone concentrations are correlated with shorter duration of ionization trails left by the meteors - O3 is electronegative and pulls the free electrons into orbit. 
+
+This piques my interest; I wonder how much data we can extrapolate from meteor scatter. In theory, we could infer the density and material composition of the meteor, however this probably will be hard to do because the time decay is also determined by the concentration of electronegative atoms in the upper atmosphere. 
+
+I at least want to figure out the trajectory and origin of the meteors.
+
+
 
 I fed the 12-hour wav file to Claude, and told Claude to increase the decibel count , I found faint carriers I hadn't noticed before, which look like are being reflected by meteor scatter.  
 
