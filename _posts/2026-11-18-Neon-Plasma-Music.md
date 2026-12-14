@@ -2,6 +2,8 @@
 layout: post
 title: "Making Music with Neon Plasma"
 description: "An extension from Plasma Entropy Source V.2, this extension module turns the base instrument into a plug and play synthesizer."
+status "In Progress"
+pin: 4
 ---
 
 ## Abstract
