@@ -9,8 +9,7 @@ description: "Listening for meteor trails by forward scatter and turning the pin
 We can detect meteors burning up in the upper atmosphere by tuning into a pilot station with a very specific MHz frequency that's unreachable during normal conditions. When a meteor passes between the receiver and distant signal being transmitted, the signal reflects off of the ionization trail being produced by the meteor and enables us to receive the distant pilot signal momentarily. The length of the signal made audible, is dependent on the size of the meteor - and the duration of time it takes to decay. The sounds produced by the ionization of meteors are unique because of this factor, the sound is only repeatable if the size of the meteor remains the same, which the probability of is low.
 
 
-# Hardware 
-I'm using an ICOM-PCR1000, an analogue low noise receiver, and a Yagi antenna. 
+I'm using an ICOM-PCR1000 which is an analogue low noise receiver, and a Yagi antenna. I'm using Spectrum Labs to analyze the signals. 
 
 ## Build Log
 
