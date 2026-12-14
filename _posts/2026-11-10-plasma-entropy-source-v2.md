@@ -3,6 +3,7 @@ layout: post
 title: "Plasma Entropy Source"
 subtitle: "V.2 — Build Log"
 pinned: true 
+status: "In Progress"
 order: 1
 description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency."
 ---
