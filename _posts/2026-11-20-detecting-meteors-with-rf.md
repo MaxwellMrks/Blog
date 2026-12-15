@@ -65,10 +65,9 @@ I've been running the 10-hour wav files through Claude - I have Claude sort thro
 I've been comparing maps from each night and see several consistencies; the most important being that events increase dramatically in frequency from 4-8 am, dip in frequency, then increase again, 9 - 11 am. 
 I think this means I've been identifying both meteors and aircraft, 4-8am are the hours of highest meteor numbers. After that, air traffic increases. 
 
+I've pointed the antenna north-west and tuned into 76.3084MHz. There's a steady pilot carrier, then another carrier which varies in DB. Sometimes in comes in strong, other times not so much. I'm still working out why, however this farther away transmitter is good for detecting scatter. 
 
-
-
-I fed the 12-hour wav file to Claude, and told Claude to increase the decibel count , I found faint carriers I hadn't noticed before, which look like are being reflected by meteor scatter.  
+I noticed a trend where this carrier increases in DB into the morning; I believe this could be reflection off of the ionosphere. Besides for that, it doesn't seem to follow any obvious pattern. I have a theory, maybe the signal drifting in and out could be from more precipitation in the air. Oxygen's electronegavity, maybe is causing high levels of reflection, 
 
 ## Links
 
