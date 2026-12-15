@@ -1,5 +1,5 @@
 
----
+--
 layout: post
 title: Accessible Ground Penetrating Radar Using Common Components
 description: Designing an open-source GPR out of discrete parts, built for people without access to funding, institutions, or online component suppliers.
