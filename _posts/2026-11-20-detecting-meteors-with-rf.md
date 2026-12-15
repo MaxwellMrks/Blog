@@ -2,7 +2,8 @@
 layout: post
 title: "Detecting Meteor Scatter"
 description: "Listening for meteor trails by forward scatter and turning the pings into sound. This project is multifaceted, there is a musical component, as well as scientific."
-pin: 2 
+pinned: true 
+order: 2
 status: "In Progress" 
 ---
 
