@@ -44,7 +44,7 @@ I filtered away the background noise and was left with a nice wav file, enabling
 
 I've been using spectrum labs, and audacity to record and manually comb through 12 hours of data at a time. It's too much, and too time consuming. With the help of Claude code, I created a better way to analyze data. A python script to enable the bookmarking of astronomical "events" that is; airplanes, moon reflections, satellites, the ISS, the meteors we are trying to find. Spectrum Labs is a rather amazing software in my opinion. The problem is it specializes in live analysis and FFTs, I needed to analyze recordings instead. The software is open source and on my GitHub 
 
-![event](/meteor1.jpeg)
+![2 Pronged meteor](/meteor1.jpeg)
 
 # Day 4 12/8 
 I now have two ICOM radio receivers; one leads to a Yagi pointed 265 degrees northwest. I haven't set up the other yet, however I will point it in the opposite direction, enabling me to compare the two spectrograms, and theoretically figure out the trajectory and origin of the meteors. 
@@ -54,6 +54,17 @@ Dr. Helio Takai has told me that higher ozone concentrations are correlated with
 This piques my interest; I wonder how much data we can extrapolate from meteor scatter. In theory, we could infer the density and material composition of the meteor, however this probably will be hard to do because the time decay is also determined by the concentration of electronegative atoms in the upper atmosphere. 
 
 I at least want to figure out the trajectory and origin of the meteors.
+
+# Day 12/14 
+I've found some fascinating meteor prospects and other strange signals. I found the strongest meteor candidate as well so far, although I don't want to claim anything as definitively a meteor yet - until I have the other receiver and antenna set up.
+
+![strong candidate](/meteor2.jpeg)
+
+It's about to be the end of Geminids, I've been collecting strange vertical signals, I'm struggling to figure out the cause. 
+I've been running the 10-hour wav files through Claude - I have Claude sort through events and filter based on decibel level, change in Hz (doppler shift) and other factors. 
+I've been comparing maps from each night and see several consistencies; the most important being that events increase dramatically in frequency from 4-8 am, dip in frequency, then increase again, 9 - 11 am. 
+I think this means I've been identifying both meteors and aircraft, 4-8am are the hours of highest meteor numbers. After that, air traffic increases. 
+
 
 
 
