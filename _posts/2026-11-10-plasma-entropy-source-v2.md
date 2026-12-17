@@ -341,8 +341,10 @@ If they are proved to be plasma striations, the interesting question is about th
 There are many questions to be answered. 
 
 # Day 17 - 12/9 
-I've been planning on how to sample the plasma frequencies, which Dr. Helio Takai speculates will be around 3.5GHz. In order to sample this, I'm going to have to mix the signal with one produced by a signal generator. I purchased a signal generator and am planning the signal chain currently. I want to generate a signal close to 3.5GHz, if this is indeed the plasma frequency. If it is, I will take the difference between them and filter out the sum. If the difference is small enough it can be in the audible range which would be really interesting, and essentially allowing me to listen to electrons oscillating in and out of the valence shell of neon atoms. Which is an insane prospect. 
+I've been planning on how to sample the plasma frequencies, which Dr. Helio Takai speculates will be around 3.5GHz. In order to sample this, I'm going to have to mix the signal with one produced by a signal generator. I purchased a signal generator and am planning the signal chain currently. I want to generate a signal close to 3.5GHz, if this is indeed the plasma frequency. If it is, I will take the difference between them and filter out the sum. If the difference is small enough it can be in the audible range which would be really interesting.
 
+# Day 18 - 12/17 
+I made serious progress today in proving the existence of plasma striations in the GSH-1. I took a slow motion video of the tube with my phone camera, I've done this before , and saw no striations, however this time I turned the exposure all the way down, and saw bright beautiful striations. Though I would like to accredit the 3KHz saw tooth to these striations, as by deductive reasoning they most likely are causing the waveform. However I need to prove it definitively with a photodiode test.  
 
 
 ## Links. 
