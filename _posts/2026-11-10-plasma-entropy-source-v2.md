@@ -351,7 +351,7 @@ I made serious progress today in proving the existence of plasma striations in t
 I'm going to do more tests, it's impossible for the camera to film the full speed of striations if they are actually around 3kHZ. I'm including a slow-motion video of the striations below. 
 A fascinating phenomenon now becomes evident in the natural discharge characteristics of the plasma, that little sphere of neon plasma near the hot cathode filament. Each ionization event seems to start at the cathode, there's a space with no ionization, (or so I initially thought) Now I wonder, if it merely seems to be a dark zone, but is actually moving in striations so fast we can't see.
 See the pictures and videos below. The coolest thing I first noticed, is the frequency of striations, and ionization events seem to be a function of the frequency of the initial ionization event at the cathode (eg: the little plasma ball). The frequency of free electrons ionizing at the cathode is much faster then the frequency that the striations are each coming into contact with the anode (speculative 3kHZ) which is very interesting. 
-<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=jIh0OSo7tZE&t=198s" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/jIh0OSo7tZE?start=198" frameborder="0" allowfullscreen></iframe>
 
 ## Links. 
 
