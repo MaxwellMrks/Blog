@@ -3,7 +3,7 @@ layout: post
 title: "Plasma Entropy Source"
 subtitle: "V.2 — Build Log"
 pinned: true 
-status: "Identified and confirmed plasma striations - designing signal chain to measure plasma frequencies speculated to be in the microwaves."
+status: "In Progress"
 order: 1
 description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency"
 ---
@@ -19,6 +19,9 @@ ionization factors. The intention is to try and identify the plasma striation
 frequency as well as predict and identify the plasma frequency. How will it appear? In what frequency? 
 
 Special thanks to Dr. Helio Takai and Prof. Adam Apostolos for supporting this project. 
+
+## Current Status
+Identified and confirmed plasma striations - designing signal chain to measure plasma frequencies speculated to be in the microwaves.
 
 ## Schematic
 
