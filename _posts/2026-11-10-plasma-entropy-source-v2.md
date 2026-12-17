@@ -3,9 +3,9 @@ layout: post
 title: "Plasma Entropy Source"
 subtitle: "V.2 — Build Log"
 pinned: true 
-status: "In Progress"
+status: "Identified and confirmed plasma striations - designing signal chain to measure plasma frequencies speculated to be in the microwaves."
 order: 1
-description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency."
+description: "Measuring the noise spectrum of a 1970s Soviet GSH-1 gas-discharge tube, and hunting for the plasma frequency"
 ---
 ![Waveform](/Finished1.jpeg)
 *Finished Instrument*
