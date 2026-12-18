@@ -67,7 +67,17 @@ I think this means I've been identifying both meteors and aircraft, 4-8am are th
 
 I've pointed the antenna north-west and tuned into 76.3084MHz. There's a steady pilot carrier, then another carrier which varies in DB. Sometimes in comes in strong, other times not so much. I'm still working out why, however this farther away transmitter is good for detecting scatter. 
 
-I noticed a trend where this carrier increases in DB into the morning; I believe this could be reflection off of the ionosphere. Besides for that, it doesn't seem to follow any obvious pattern. I have a theory, maybe the signal drifting in and out could be from more precipitation in the air. Oxygen's electronegavity, maybe is causing high levels of reflection, 
+I noticed a trend where this carrier increases in DB into the morning; I believe this could be reflection off of the ionosphere. Besides for that, it doesn't seem to follow any obvious pattern. I have a theory, maybe the signal drifting in and out could be from more precipitation in the air. Oxygen's electronegavity, maybe is causing high levels of reflection. 
+
+Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 12/16/26, displayed in grid format.
+
+{% include slider.html match="meteor-images/meteor/1212/" caption="12 December — 15 events" %}
+
+{% include slider.html match="meteor-images/meteor/1213/" caption="13 December — 21 events" %}
+
+{% include slider.html match="meteor-images/meteor/1215/" caption="15 December — 7 events" %}
+
+{% include slider.html match="meteor-images/meteor/1216/" caption="16 December — 25 events" %}
 
 ## Links
 
