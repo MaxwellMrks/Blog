@@ -71,13 +71,13 @@ I noticed a trend where this carrier increases in DB into the morning; I believe
 
 Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 12/16/26, displayed in grid format.
 
-{% include slider.html match="meteor-images/meteor/1212/" caption="12 December — 15 events" %}
+{% include slider.html match="meteor-images/meteor/1212/" caption="December 12th" %}
 
-{% include slider.html match="meteor-images/meteor/1213/" caption="13 December — 21 events" %}
+{% include slider.html match="meteor-images/meteor/1213/" caption="December 13th" %}
 
-{% include slider.html match="meteor-images/meteor/1215/" caption="15 December — 7 events" %}
+{% include slider.html match="meteor-images/meteor/1215/" caption="December 15th" %}
 
-{% include slider.html match="meteor-images/meteor/1216/" caption="16 December — 25 events" %}
+{% include slider.html match="meteor-images/meteor/1216/" caption="December 16th" %}
 
 ## Links
 
