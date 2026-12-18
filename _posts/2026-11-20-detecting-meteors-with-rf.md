@@ -81,8 +81,9 @@ Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 1
 
 There are patterns which are indicative of classical meteor signals, for instance take these events. 
 
-![Typicalmeteor](/meteor2.jpeg)
-![Typicalmeteor](/meteor2.jpeg)
+![Typicalmeteor](/n28_burst2.png)
+![Typicalmeteor](/12.13Meteor.png)
+![Typicalmeteor](/12.13Meteor.png)
 
 We can see a lack of doppler shift, and sudden emergence of the signal seemingly from nowhere. 
 Then there are signals which I believe to be meteors but appear differently in geometry, for instance take these events below. 
