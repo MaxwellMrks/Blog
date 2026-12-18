@@ -1,0 +1,25 @@
+{%- comment -%}
+  Auto-slider. Builds a swipeable strip from every image whose path
+  contains  include.match  — no need to list them one by one.
+
+  Usage in a post:
+      {% include slider.html match="meteor" %}
+      {% include slider.html match="meteor" hint="Swipe through the pings" caption="One night of meteor scatter" %}
+
+  Images sorted by path, so number them 01, 02, 10 to control order.
+{%- endcomment -%}
+{%- assign shots = site.static_files | sort: "path" -%}
+<div class="slider">
+{%- for f in shots -%}
+{%- if f.path contains include.match -%}
+{%- assign e = f.extname | downcase -%}
+{%- if e == ".jpg" or e == ".jpeg" or e == ".png" or e == ".gif" or e == ".webp" -%}
+<img src="{{ f.path | relative_url }}" alt="{{ include.alt | default: f.basename }}" loading="lazy" decoding="async">
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+</div>
+<div class="slider-hint">{{ include.hint | default: "Swipe →" }}</div>
+{%- if include.caption %}
+<div class="caption">{{ include.caption }}</div>
+{%- endif -%}
