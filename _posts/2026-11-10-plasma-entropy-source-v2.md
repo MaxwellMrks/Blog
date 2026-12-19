@@ -354,13 +354,16 @@ See the pictures and videos below. The coolest thing I first noticed, is the fre
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/jIh0OSo7tZE?start=198" frameborder="0" allowfullscreen></iframe>
 
 # Day 19 - 12/18
-I definitively proved the 3KHz saw tooth is from plasma striations by method of photodiode. I reverse biased a photodiode at 10Vdc from a linear power supply with a 150-ohm resistor in order to amplify the signal. I made sure the power supply had no residual noise, (it didn't of course because it's a linear old-fashioned supply) I strapped the reversed biased diode to the GSH-1 in the middle of the glass envelope. I connected it to channel one of my oscilloscopes, and the anode (3kHz signal) to the external trigger input of the scope. What I found was exciting and proved what I had been theorizing all along. The signal from the photodiode closely resembles the 3KHz anode signal. (see below) 
+I definitively proved the 3KHz saw tooth is from plasma striations by method of photodiode. I reverse biased a photodiode at 10Vdc from a linear power supply with a 150-ohm resistor in order to amplify the signal. I made sure the power supply had no residual noise, (it didn't of course because it's a linear old-fashioned supply) I strapped the reversed biased diode to the GSH-1 in the middle of the glass envelope. I connected it to channel one of my oscilloscopes, and the anode (3kHz signal) to the external trigger input of the scope. What I found was exciting and proved what I had been theorizing all along. The signal from the photodiode closely resembles the 3KHz anode signal. (see below)
+
+**Signal from photodiode**
 ![Waveform](/IMG_0973.jpeg)
 ![Waveform](/IMG_0974.jpeg)
 ![Waveform](/IMG_0978.jpeg)
-**Signal from photodiode**
+
+**Signal from anode**
 ![Waveform](/Finished7.jpeg)
-**Signal anode**
+
 I messed around with the level, and found that the signals were completely in sync, both at 3kHz. 
 
 ## Links. 
