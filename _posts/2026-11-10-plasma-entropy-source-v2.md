@@ -21,7 +21,7 @@ frequency as well as predict and identify the plasma frequency. How will it appe
 Special thanks to Dr. Helio Takai and Prof. Adam Apostolos for supporting this project. 
 
 ## Current Status
-Identified and confirmed plasma striations - designing signal chain to measure plasma frequencies speculated to be in the microwaves.
+Identified and confirmed plasma striations, proved the striations to be a 3kHz sawtooth. Designing signal chain to measure plasma frequencies speculated to be in the microwaves.
 
 ## Schematic
 
@@ -353,7 +353,13 @@ A fascinating phenomenon now becomes evident in the natural discharge characteri
 See the pictures and videos below. The coolest thing I first noticed, is the frequency of striations, and ionization events seem to be a function of the frequency of the initial ionization event at the cathode (eg: the little plasma ball). The frequency of free electrons ionizing at the cathode is offset from the frequency that striations are each coming into contact with the anode (speculative 3kHZ) which is very interesting. 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/jIh0OSo7tZE?start=198" frameborder="0" allowfullscreen></iframe>
 
-
+# Day 19 - 12/18
+I definitively proved the 3KHz saw tooth is from plasma striations by method of photodiode. I reverse biased a photodiode at 10Vdc from a linear power supply with a 150-ohm resistor in order to amplify the signal. I made sure the power supply had no residual noise, (it didn't of course because it's a linear old-fashioned supply) I strapped the reversed biased diode to the GSH-1 in the middle of the glass envelope. I connected it to channel one of my oscilloscopes, and the anode (3kHz signal) to the external trigger input of the scope. What I found was exciting and proved what I had been theorizing all along. The signal from the photodiode closely resembles the 3KHz anode signal. (see below) 
+![Waveform](/Finished7.jpeg)
+**3KHz Saw tooth on the anode**
+![Waveform](/Finished7.jpeg)
+**Signal from photodiode**
+I messed around with the level, and found that the signals were completely in sync, both at 3kHz. 
 
 ## Links. 
 
