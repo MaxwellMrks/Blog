@@ -70,6 +70,7 @@ I've pointed the antenna north-west and tuned into 76.3084MHz. There's a steady 
 I noticed a trend where this carrier increases in DB into the morning; I believe this could be reflection off of the ionosphere. Besides for that, it doesn't seem to follow any obvious pattern. I have a theory, maybe the signal drifting in and out could be from more precipitation in the air. Oxygen's electronegavity, maybe is causing high levels of reflection. 
 
 Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 12/16/26, displayed in grid format.
+The 76.3084MHz signal post mixing is seen around 1400Hz, which is the digital TV carrier pilot. This is coming from a transmitter relatively close by. There is another carrier pilot slightly lower in Hz from a transmitter farther away, that comes in sporadically, I believe depending on weather, and the amount of ionization in the ionosphere. Overtime, the weaker carrier can be seen getting stronger in the morning. I believe this weak carrier's strength is dependent on the condition of the ionosphere, as well as amount of percipitation in the atmosphere between the transmitter and receiver (me).
 
 {% include slider.html match="meteor-images/meteor/1212/" caption="December 12th" %}
 
@@ -81,7 +82,7 @@ Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 1
 
 There are patterns which are indicative of classical meteor signals, for instance take these events. 
 
-![Typicalmeteor](/n28_burst2.png)
+![Typicalmeteor](/12.13Meteor.png)
 ![Typicalmeteor](/12.13Meteor.png)
 ![Typicalmeteor](/12.13Meteor.png)
 
