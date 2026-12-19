@@ -72,6 +72,7 @@ I noticed a trend where this carrier increases in DB into the morning; I believe
 Here are some of the events filtered out from the Geminid weekend, 12/12/26 to 12/16/26, displayed in grid format.
 The 76.3084MHz signal post mixing is seen around 1400Hz, which is the digital TV carrier pilot. This is coming from a transmitter relatively close by. There is another carrier pilot slightly lower in Hz from a transmitter farther away, that comes in sporadically, I believe depending on weather, and the amount of ionization in the ionosphere. Overtime, the weaker carrier can be seen getting stronger in the morning. I believe this weak carrier's strength is dependent on the condition of the ionosphere, as well as amount of percipitation in the atmosphere between the transmitter and receiver (me).
 
+
 {% include slider.html match="meteor-images/meteor/1212/" caption="December 12th" %}
 
 {% include slider.html match="meteor-images/meteor/1213/" caption="December 13th" %}
@@ -81,6 +82,7 @@ The 76.3084MHz signal post mixing is seen around 1400Hz, which is the digital TV
 {% include slider.html match="meteor-images/meteor/1216/" caption="December 16th" %}
 
 There are patterns which are indicative of classical meteor signals, for instance take these events. 
+When a object of reflection, which is a mass of free electrons (metal, plasma etc) comes between the transmitter of the weak carrier and receiver, the transmitted signal comes in stronger in DB.
 
 ![Typicalmeteor](/12.13Meteor.png)
 ![Typicalmeteor](/12.13Meteor.png)
