@@ -366,6 +366,12 @@ I definitively proved the 3KHz saw tooth is from plasma striations by method of 
 
 I messed around with the level, and found that the signals were completely in sync, both at 3kHz. 
 
+# Day 20 - 12/23
+
+I put together another identical photodiode, with a 150k resistor, reversed biased. Now I have one photodiode on the cathode of the tube, and one on the anode. This is my methodology to figure out whether the striations are moving or standing waves. Because channel 2 on my scope is broken, I plug one photodiode into the external trigger input, and the other into channel 1, so I can see if they are matching in phase and frequency. 
+
+I found they are indeed both 3khz, but with slightly different wave forms which is interesting.
+
 ## Links. 
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
