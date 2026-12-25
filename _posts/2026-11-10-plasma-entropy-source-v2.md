@@ -372,11 +372,18 @@ I put together another identical photodiode, with a 150k resistor, reversed bias
 
 I found they are indeed both 3khz, but with slightly different wave forms which is interesting.
 
-![Waveform](/IMG_0978.jpeg)
+![Waveform](/Anodesignal.jpeg)
 **Photodiode on anode** 
 
-![Waveform](/IMG_0978.jpeg)
+![Waveform](/Cathodesignal.jpeg)
 **Photodiode on cathode**
+
+Even though my cheap handheld scope says frequencies other than 3kHz sometimes, we can see in actuality it is 3kHz. Each peak makes up around 3 divisions, in this case being 100us each. 
+
+I also 3D printed a janky spectrometer, in order to confirm the gas makeup being only neon, the spectral lines seemed to check out and match typical neon emissions. 
+![Waveform](/Spectrometer.jpeg)
+
+
 
 ## Links. 
 
