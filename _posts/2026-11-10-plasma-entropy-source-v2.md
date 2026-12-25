@@ -380,6 +380,12 @@ I found they are indeed both 3khz, but with slightly different wave forms which 
 
 Even though my cheap handheld scope says frequencies other than 3kHz sometimes, we can see in actuality it is 3kHz. Each peak makes up around 3 divisions, in this case being 100us each. 
 
+These 3kHz signals are also in sync; I plugged one photodiode into the external trigger input on my scope and discovered them to match up perfectly. 
+
+This means the striations are standing waves instead of moving; If they were moving waves, they wouldn't be in sync, but the same frequency I speculate. 
+
+Even though they are standing waves, the shape of the waveform does shift and change towards the anode interestingly enough as can be seen from the previous photos. 
+
 I also 3D printed a janky spectrometer, in order to confirm the gas makeup being only neon, the spectral lines seemed to check out and match typical neon emissions. 
 ![Waveform](/Spectrometer.jpeg)
 
