@@ -372,6 +372,12 @@ I put together another identical photodiode, with a 150k resistor, reversed bias
 
 I found they are indeed both 3khz, but with slightly different wave forms which is interesting.
 
+![Waveform](/IMG_0978.jpeg)
+**Photodiode on anode** 
+
+![Waveform](/IMG_0978.jpeg)
+**Photodiode on cathode**
+
 ## Links. 
 
 - [Source and files on GitHub](https://github.com/MaxwellMrks/Plasma-Entropy-Source-V.2)
