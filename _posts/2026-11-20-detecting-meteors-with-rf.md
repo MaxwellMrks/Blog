@@ -82,17 +82,22 @@ The 76.3084MHz signal post mixing is seen around 1400Hz, which is the digital TV
 {% include slider.html match="meteor-images/meteor/1216/" caption="December 16th" %}
 
 There are patterns which are indicative of typical meteor signals, for instance take these events. 
-When a object of reflection, which is a mass of free electrons (metal, plasma etc) comes between the transmitter of the weak carrier and receiver, the transmitted signal comes in stronger in DB.
+When a object of reflection, which is a mass of free electrons (metal, plasma) comes between the transmitter of the weak carrier and receiver, the transmitted signal comes in stronger in DB.
 
 ![Typicalmeteor](/12.13Meteor.png)
-![Typicalmeteor](/12.13Meteor.png)
+![Typicalmeteor](/meteor1.png)
 ![Typicalmeteor](/12.13Meteor.png)
 
-We can see a lack of doppler shift, and sudden emergence of the signal seemingly from nowhere. 
+Typically, there is a lack of doppler shift, and sudden emergence of the signal seemingly from nowhere. 
 Then there are signals which I believe to be meteors but appear differently in geometry, for instance take these events below. 
 
+![Typicalmeteor](/Meteor2.png)
+
+I find this signal to be particularly interesting, although the signal smears across many frequencies in a seemingly vertical line, there is actually an extremely slight angle to it, a decrease in frequency in a very short amount of time, this cold be indicadive of a very fast meteor but needs closer analaysis.
+
 ![Typicalmeteor](/meteor2.jpeg)
-![Typicalmeteor](/meteor2.jpeg)
+
+
 
 ## Links
 
