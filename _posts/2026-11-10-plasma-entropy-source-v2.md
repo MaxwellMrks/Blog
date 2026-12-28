@@ -389,6 +389,12 @@ Even though they are standing waves, the shape of the waveform does shift and ch
 I also 3D printed a janky spectrometer, in order to confirm the gas makeup being only neon, the spectral lines seemed to check out and match typical neon emissions. 
 ![Waveform](/Spectrometer.jpeg)
 
+# Day 21 - 12/28
+
+I've been reading research on plasma striations in argon. I've decided to create a model in python to simulate plasma striations. 
+https://arxiv.org/pdf/2111.10941
+The article mentions many phenomena, namely how in uniform electrical fields (such as mine) striations are still present in gas discharge tubes. The striations are irregular and change from cathode to anode, just as mine do in my instrument. I'm working on a python model, to try and model my tube striations.  
+
 
 
 ## Links. 
