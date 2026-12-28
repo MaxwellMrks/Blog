@@ -81,7 +81,7 @@ The 76.3084MHz signal post mixing is seen around 1400Hz, which is the digital TV
 
 {% include slider.html match="meteor-images/meteor/1216/" caption="December 16th" %}
 
-There are patterns which are indicative of classical meteor signals, for instance take these events. 
+There are patterns which are indicative of typical meteor signals, for instance take these events. 
 When a object of reflection, which is a mass of free electrons (metal, plasma etc) comes between the transmitter of the weak carrier and receiver, the transmitted signal comes in stronger in DB.
 
 ![Typicalmeteor](/12.13Meteor.png)
