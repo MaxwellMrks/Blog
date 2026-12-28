@@ -393,7 +393,9 @@ I also 3D printed a janky spectrometer, in order to confirm the gas makeup being
 
 I've been reading research on plasma striations in argon. I've decided to create a model in python to simulate plasma striations. 
 https://arxiv.org/pdf/2111.10941
-The article mentions many phenomena, namely how in uniform electrical fields (such as mine) striations are still present in gas discharge tubes. The striations are irregular and change from cathode to anode, just as mine do in my instrument. I'm working on a python model, to try and model my tube striations.  
+The article mentions many phenomena, namely how in uniform electrical fields (such as mine) striations are still present in gas discharge tubes. The striations are irregular and change from cathode to anode, just as mine do in my instrument. I'm working on a python model, to try and model my tube striations. To my surprise, hot and cold cathode produce the same results, which is interesting. One would assume the extra electrons boiled of the filament via thermionic emission would affect striations, due to a larger number of original electrons, effecting Townsend discharge. 
+
+The article also revealed more current equates to a more consistent electric field, and lack of striations, this is because of higher electron density. One would therefore assume, the additional electrons from the hot cathode would decrease frequency of striations, although the current produced by thermionic emission is probably quite negligible, hence the lack of effect.  
 
 
 
