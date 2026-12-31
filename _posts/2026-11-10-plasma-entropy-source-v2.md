@@ -426,9 +426,11 @@ Cells: 140 (default)
 
 ![1000us](/Striation_simulation1ms.jpg)
 
-The data shows some striking similarities between the GSH-1 experiment and the model shown - the double peaked sawtooth is present in both the model, and anode signal, and photodiode signals. It's been a constant through every experiment despite the difference in frequency. The anode and photodiode signal tells us the striations are a 3kHz signal; the model tells us it's a 38-40kHz signal. 
+The data shows some striking similarities and differences between the GSH-1 experiment and the model shown - the double peaked sawtooth is present in both the model, and anode signal, and photodiode signals. It's been a constant through every experiment despite the difference in frequency. The anode and photodiode signal tells us the striations are a 3kHz signal; the model tells us it's a 38-40kHz signal. 
 I theorize something is speeding up the striations in the model. 
-At 1 Torr, I am merely guessing the pressure of the GSH-1. In the paper (Ref.1) 
+At 1 Torr, I am merely guessing the pressure of the GSH-1, I will experiment with other pressures to see what changes. In the paper (Ref.1)\
+
+In the model, we can see the negative glow as well as where the striations start, around 3 cm past the cathode. The model shows the striations to be moving waves, moving towards the cathode from the anode with highest density of electrons at the anode. This is very interesting.
 
 
 ## Links. 
