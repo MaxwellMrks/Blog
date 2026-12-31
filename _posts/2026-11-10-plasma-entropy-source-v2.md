@@ -424,7 +424,7 @@ Cells: 140 (default)
 ![500us](/Striation_simulation500us.jpg)
 
 
-![1000us](Striation_simulation1ms.jpg)
+![1000us](/Striation_simulation1ms.jpg)
 
 
 
