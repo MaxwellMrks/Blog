@@ -432,6 +432,8 @@ At 1 Torr, I am merely guessing the pressure of the GSH-1, I will experiment wit
 
 In the model, we can see the negative glow as well as where the striations start, around 3 cm past the cathode. The model shows the striations to be moving waves, moving towards the cathode from the anode with highest density of electrons at the anode. This is very interesting.
 
+Looking at the last simulation, the waveform for 1ms of electron density looks identical to 1ms of the anode waveform on an oscilloscope. 
+
 
 ## Links. 
 
