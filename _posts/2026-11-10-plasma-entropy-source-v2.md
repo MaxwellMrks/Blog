@@ -419,13 +419,13 @@ Bins per excitation level: 20
 Cells: 140 (default) 
 
 ![100us](/Striation_simulation100us2.jpg)
-**100us**
+
 
 ![500us](/Striation_simulation500us.jpg)
-**500us**
 
-![1000us(1ms)](Striation_simulation1ms.jpg)
-**1000us**
+
+![1000us](Striation_simulation1ms.jpg)
+
 
 
 
