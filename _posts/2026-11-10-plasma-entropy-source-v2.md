@@ -440,7 +440,7 @@ I read in the article (Ref.1) that once the existence of metastable argon atoms 
 
 See the updated model below. 
 
-![8kHz model of striations](/Striationsimulation2.jpg)
+![8kHz model of striations](/model_summary_page-v3.png)
 
 New year, new scope. I recently made a substantial and worthwhile investment in a new oscilloscope; this enabled me to make some substantial discoveries.
 
@@ -449,13 +449,13 @@ I continued with the photodiode experiments, diode 1 is on the anode, the positi
 Bottom trace is the constant, diode 1 on the anode. 
 The top trace is diode 2, the one being moved up the tube. 
 
-![Traces](/Striationsimulation2.jpg)
+![Traces](/Photodiode1.png)
 **At cathode, "purest node"**
 
-![Traces](/Striationsimulation2.jpg)
+![Traces](/diode14cmfromcathode.png)
 **14cm from cathode (middle of the tube)**
 
-![Traces](/Striationsimulation2.jpg)
+![Traces](/22cmfromcathode.png)
 **22cm from cathode (closer to anode)**
 
 Dr. Helio Takai mentioned the first "sphere" or "node" at the cathode, to be the first - or "pure node" of striations. Where the striations start. We speculate the waveform is changing overtime as its proximity to the anode decreases. 
@@ -464,7 +464,7 @@ I believe this data proves this to be true.
 Next, I plugged the anode photodiode into the scope, as well as the speculated striation signal - coupled directly from the anode (300vdc). 
 The photodiode trace is on the top, and direct anode signal on the bottom.
 
-![Traces](/Striationsimulation2.jpg)
+![Traces](/photodiodeonanode.png)
 
 This is substantial, the signals are almost directly inverted. The explanation I believe is as follows. 
 The more current flowing through the tube, results in more ionization taking place, and more light as emission. 
