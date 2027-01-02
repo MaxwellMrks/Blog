@@ -466,7 +466,7 @@ The photodiode trace is on the top, and direct anode signal on the bottom.
 
 ![Traces](/photodiodeonanode.png)
 
-This is substantial, the signals are almost directly inverted. The explanation I believe is as follows. 
+This is substantial, the signals are inverted. The explanation I believe is as follows. 
 The more current flowing through the tube, results in more ionization taking place, and more light as emission. 
 Therefore, light in higher amplitude of emission = more current. 
 more current = less voltage, explaining the inverted anode signal in proportion to the photodiode signal. 
