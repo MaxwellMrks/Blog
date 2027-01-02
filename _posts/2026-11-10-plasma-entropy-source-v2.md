@@ -397,7 +397,7 @@ The article mentions many phenomena, namely how in uniform electrical fields (su
 
 The article also revealed more current equates to a more consistent electric field, and lack of striations, this is because of higher electron density. One would therefore assume, the additional electrons from the hot cathode would decrease frequency of striations, although the current produced by thermionic emission is probably quite negligible, hence the lack of effect.  
 
-# Day 22 - 13/29
+# Day 22 - 13/29/26
 
 The model came out well, I started out with three models, with all of the same parameters except for time frame. See the parameters I set for the three simulations below. 
 Electrode gap: 14 cm
@@ -428,11 +428,49 @@ Cells: 140 (default)
 
 The data shows some striking similarities and differences between the GSH-1 experiment and the model shown - the double peaked sawtooth is present in both the model, and anode signal, and photodiode signals. It's been a constant through every experiment despite the difference in frequency. The anode and photodiode signal tells us the striations are a 3kHz signal; the model tells us it's a 38-40kHz signal. 
 I theorize something is speeding up the striations in the model. 
-At 1 Torr, I am merely guessing the pressure of the GSH-1, I will experiment with other pressures to see what changes. In the paper (Ref.1)\
+At 1 Torr, I am merely guessing the pressure of the GSH-1, I will experiment with other pressures to see what changes. In the paper (Ref.1).
 
 In the model, we can see the negative glow as well as where the striations start, around 3 cm past the cathode. The model shows the striations to be moving waves, moving towards the cathode from the anode with highest density of electrons at the anode. This is very interesting.
 
 Looking at the last simulation, the waveform for 1ms of electron density looks identical to 1ms of the anode waveform on an oscilloscope. 
+
+# Day 23 - 1/1/27
+
+I read in the article (Ref.1) that once the existence of metastable argon atoms was added to the simulation, the frequency of striations decreased by 100x. I decided to try it for myself and altered the model to contain metastable neon atoms. The frequency dropped to 8kHz, which is substantial. I theorize the frequency to be still sped up due to me guessing on certain variables such as pressure. 
+
+See the updated model below. 
+
+![8kHz model of striations](/Striationsimulation2.jpg)
+
+New year, new scope. I recently made a substantial and worthwhile investment in a new oscilloscope; this enabled me to make some substantial discoveries.
+
+I continued with the photodiode experiments, diode 1 is on the anode, the position remains constant throughout the experiment's entirety. Diode 2 slides up from the cathode in segments. 
+
+Bottom trace is the constant, diode 1 on the anode. 
+The top trace is diode 2, the one being moved up the tube. 
+
+![Traces](/Striationsimulation2.jpg)
+**At cathode, "purest node"**
+
+![Traces](/Striationsimulation2.jpg)
+**14cm from cathode (middle of the tube)**
+
+![Traces](/Striationsimulation2.jpg)
+**22cm from cathode (closer to anode)**
+
+Dr. Helio Takai mentioned the first "sphere" or "node" at the cathode, to be the first - or "pure node" of striations. Where the striations start. We speculate the waveform is changing overtime as its proximity to the anode decreases. 
+I believe this data proves this to be true. 
+
+Next, I plugged the anode photodiode into the scope, as well as the speculated striation signal - coupled directly from the anode (300vdc). 
+The photodiode trace is on the top, and direct anode signal on the bottom.
+
+![Traces](/Striationsimulation2.jpg)
+
+This is substantial, the signals are almost directly inverted. The explanation I believe is as follows. 
+The more current flowing through the tube, results in more ionization taking place, and more light as emission. 
+Therefore, light in higher amplitude of emission = more current. 
+more current = less voltage, explaining the inverted anode signal in proportion to the photodiode signal. 
+
 
 
 ## Links. 
